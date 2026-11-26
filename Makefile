@@ -9,6 +9,11 @@ output/table_one.rds: code/01_make_table.R output/eeg_clean.rds
 
 output/figure_one.png: code/02_make_figure.R output/eeg_clean.rds
 	Rscript code/02_make_figure.R
+	
+	
+.PHONY: install
+install:
+	Rscript -e "renv::restore(prompt = FALSE)"
 
 .PHONY: clean
 clean:
