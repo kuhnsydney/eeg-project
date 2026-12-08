@@ -7,3 +7,5 @@ FinalProject2_EEG.pdf
 .RData
 .DS_Store
 .RDataTmp*
+report/*
+!report/.gitkeep
